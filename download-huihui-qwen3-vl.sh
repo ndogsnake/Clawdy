@@ -12,7 +12,7 @@
 set -euo pipefail
 
 QUANT="${QUANT:-i1-Q5_K_S}"
-DEST="${DEST:-./qwen3vl-32b-abliterated}"
+DEST="${DEST:-$HOME/models/qwen3vl-32b-abliterated}"
 I1_REPO="mradermacher/Huihui-Qwen3-VL-32B-Instruct-abliterated-i1-GGUF"
 STATIC_REPO="mradermacher/Huihui-Qwen3-VL-32B-Instruct-abliterated-GGUF"
 
